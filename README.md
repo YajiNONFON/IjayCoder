@@ -1,80 +1,62 @@
-# Yaji Nonfon — Backend Developer
+# Yaji NONFON — Freelance Backend Developer
 
-**Node.js · TypeScript · PostgreSQL · Prisma · Express.js**
+**Node.js · TypeScript · Web & Mobile Applications · Business Automation**
 
-Freelance backend developer based in Accra, Ghana. I build secure, scalable REST APIs and complete web applications for entrepreneurs and startups across Africa and beyond.
+I'm a freelance developer based in Benin. I build web and mobile applications, professional websites, APIs, and business automation tools that help companies save time, simplify operations, and strengthen their online presence.
+
+[Explore my portfolio — YAJIDEV](https://www.yajidev.com)
 
 ---
 
 ## What I Build
 
-- **REST APIs** — Clean architecture, JWT authentication, role-based access control
-- **Web Applications** — Full-stack delivery with Next.js and Tailwind CSS when needed
-- **Billing & Finance Systems** — Quotes, contracts, invoices, payments with full traceability
-- **Mobile-First Platforms** — Responsive web apps and React Native mobile applications
+- **Business Applications** — Custom tools for billing, inventory, orders, and daily business operations.
+- **Backend & APIs** — REST APIs, authentication, database management, and third-party integrations.
+- **Web & Mobile Applications** — Responsive web applications and mobile-first experiences.
+- **Business Automation** — Digital workflows that reduce repetitive manual tasks.
+- **Professional Websites** — Business websites that showcase services and facilitate customer inquiries.
 
 ---
 
-## Projects
+## Featured Projects
 
-| Project | Description | Stack | Status |
-|---|---|---|---|
-| [Billing SaaS](https://apibill.yajidev.com/api/docs/) | Complete invoicing system — quotes, contracts, invoices, receipts, audit logs | Node.js · TypeScript · Prisma · PostgreSQL | ✅ Live |
-| [Mp Recharge](https://mprecharge.com) | Mobile-first financial transaction platform — 100+ active users | Node.js · TypeScript · Next.js · React Native | ✅ Live |
-| [Stockwise](https://stockapi.yajidev.com/api/docs) | Mobile-first inventory management system | Node.js · TypeScript · Next.js · PostgreSQL  | ✅ Live |
-| [Ticket Management](https://github.com/YajiNONFON/ticket-system) | Role-based ticket platform with JWT auth and email notifications | Node.js · TypeScript · Prisma · PostgreSQL | ✅ Live |
-| [AI Summarizer](https://github.com/YajiNONFON/summarizer) | AI-powered document summarizer using Hugging Face API | Node.js · TypeScript · Next.js | ⚙️ Built  |
-| [Order Management API](https://github.com/YajiNONFON/order-management-api) | Complete order management REST API with product and inventory tracking | Node.js · TypeScript · Prisma · PostgreSQL | ⚙️ Built  |
+| Project | Description |
+|---------|-------------|
+| [Eya Facture](https://bill.yajidev.com) | Business management application for customers, quotes, contracts, invoices, receipts, and payments. |
+| [Stockwise](https://stock.yajidev.com) | Business management application for WhatsApp sellers, with order, inventory, customer, and revenue tracking. |
+| MP Recharge | Mobile recharge and withdrawal platform developed from scratch, reaching over 400 users. |
+| [DJO Local](https://djolocal.com) | Local marketplace connecting people with service providers in Benin by trade and location. |
 
 ---
 
 ## Tech Stack
 
-**Backend**
-```
-Node.js   TypeScript   Express.js   Prisma ORM   REST API Design   JWT Auth   Zod
-```
+### Backend
+Node.js · TypeScript · Express.js · Prisma ORM · REST APIs · JWT · Zod
 
-**Frontend**
-```
-Next.js   React   React Native   Tailwind CSS   Shadcn/UI
-```
+### Frontend & Mobile
+Next.js · React · React Native · Tailwind CSS · shadcn/ui
 
-**Databases**
-```
-PostgreSQL   MongoDB   Firebase Firestore
-```
+### Databases
+PostgreSQL · MongoDB · Supabase · Firebase Firestore
 
-**Tools**
-```
-Git   Docker   Swagger UI   Postman   Render   Railway
-```
+### Tools & Deployment
+Git · GitHub · Docker · Postman · Swagger · Render · Railway
 
-**Integrations**
-```
-Stripe   Paystack   FedaPay   Nodemailer   Hugging Face API   PDFKit
-```
+### Integrations
+Mobile Money · Paystack · FedaPay · Stripe · Google OAuth · Nodemailer
 
 ---
 
-## Live API Demo
-
-The Billing SaaS API is fully documented and deployed in production.
-You can explore all endpoints, test authentication, and browse the complete API reference:
-
-**[apibill.yajidev.com/api/docs](https://apibill.yajidev.com/api/docs/)**
-
----
-
-## Contact
+## Let's Connect
 
 | | |
 |---|---|
-| Portfolio | [yajidev.com](https://yajidev.com) |
-| LinkedIn | [linkedin.com/in/yajinonfon](https://linkedin.com/in/yajinonfon) |
-| Email | sonagnonyaji@gmail.com |
-| WhatsApp | +233 532 606 416 |
-| Location | Accra, Ghana — Available remotely |
+| Portfolio | [yajidev.com](https://www.yajidev.com) |
+| LinkedIn | [Yaji NONFON](https://www.linkedin.com/in/yajinonfon) |
+| Email | [sonagnonyaji@gmail.com](mailto:sonagnonyaji@gmail.com) |
+| WhatsApp | [+229 44388408](https://wa.me/22944388408) |
+| Location | Benin — Available remotely |
 
 ---
 
